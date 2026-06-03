@@ -1,0 +1,4 @@
+config.json
+cron_log.log
+*env/
+
